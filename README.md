@@ -17,7 +17,7 @@ Aplikasi Perpustakaan merupakan aplikasi Android berbasis Kotlin yang digunakan 
 
 Link repo REST API : https://github.com/2511500057-ai/uts-perpustakaan
 
-Nama ENDPOINT : peminjaman.php
+Nama ENDPOINT : api/peminjaman.php
 
 ## 4. Tabel mapping field
 
