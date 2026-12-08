@@ -52,8 +52,8 @@ Perangkat yang digunakan : Emulator (Pixel 6)
 
 Screenshot pengujian aplikasi terdapat pada folder `screenshots/`.
 
-| Nama File | |
-|---|---|
+| Nama File |
+|---|
 | `01-koneksi.png` |
 | `02-list.png` |
 | `03-detail.png` |
