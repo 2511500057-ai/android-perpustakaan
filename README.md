@@ -19,7 +19,7 @@ Link repo REST API : https://github.com/2511500057-ai/uts-perpustakaan
 
 Nama ENDPOINT : api/peminjaman.php
 
-## 4. Tabel mapping field
+## 4. Tabel mapping field 
 
 | Jenis | Field API | Keterangan |
 |---|---|---|
