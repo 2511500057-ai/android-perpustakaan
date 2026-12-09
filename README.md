@@ -62,7 +62,7 @@ Screenshot pengujian aplikasi terdapat pada folder `screenshots/`.
 | `05b-post-201.png` |
 | `06a-put-form.png` |
 | `06b-put-toast.png` |
-| `06c-put-200.png` |
+| `06c-put-200.png` |  
 | `07a-delete-dialog.png` |
 | `07b-delete-200.png` |
 | `07c-delete-list.png` |
